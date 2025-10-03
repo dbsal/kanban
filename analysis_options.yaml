@@ -1,0 +1,14 @@
+# packages, and plugins designed to encourage good coding practices.
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  enable-experiment:
+    - dot-shorthands
+
+linter:
+  # producing the lint.
+  rules:
+    avoid_print: true
+    prefer_single_quotes: true
+# Additional information about this file can be found at
+# https://dart.dev/guides/language/analysis-options
